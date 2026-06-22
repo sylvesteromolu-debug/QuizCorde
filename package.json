@@ -1,0 +1,17 @@
+{
+  "name": "discord-quiz-glados-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord de quiz interactif avec boutons, classement et personnalité sarcastique.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
