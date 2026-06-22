@@ -1,3 +1,13 @@
+const http = require("http");
+
+const PORT = process.env.PORT || 3000;
+
+http.createServer((req, res) => {
+  res.writeHead(200);
+  res.end("QuizCorde is alive");
+}).listen(PORT, () => {
+  console.log(`Web server running on port ${PORT}`);
+});
 require("dotenv").config();
 const {
   Client,
